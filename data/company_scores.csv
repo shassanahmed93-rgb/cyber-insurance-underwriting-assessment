@@ -1,0 +1,13 @@
+company,category,weight_percent,rating_out_of_5,weighted_points,assessment_basis
+MGM Resorts International,Governance,20,4,16,Public FY2025 10-K disclosures
+MGM Resorts International,Incident response and recovery,20,3,12,Public FY2025 10-K and FY2023 incident disclosures
+MGM Resorts International,Identity and access management,15,2,6,Publicly available disclosures; limited detail is not proof of absent controls
+MGM Resorts International,Third-party risk,15,3,9,Public FY2025 10-K disclosures
+MGM Resorts International,Data protection,15,3,9,Public FY2025 10-K and FY2023 incident disclosures
+MGM Resorts International,Business continuity,15,3,9,Public FY2025 10-K and FY2023 incident disclosures
+Caesars Entertainment,Governance,20,4,16,Public FY2025 10-K disclosures
+Caesars Entertainment,Incident response and recovery,20,4,16,Public FY2025 10-K and FY2023 incident disclosures
+Caesars Entertainment,Identity and access management,15,2,6,Publicly available disclosures; limited detail is not proof of absent controls
+Caesars Entertainment,Third-party risk,15,3,9,Public FY2025 10-K and FY2023 incident disclosures
+Caesars Entertainment,Data protection,15,3,9,Public FY2025 10-K and FY2023 incident disclosures
+Caesars Entertainment,Business continuity,15,3,9,Public FY2025 10-K and FY2023 incident disclosures
